@@ -36,7 +36,7 @@ adapter.
 From a local checkout:
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/Selahattinozdmr/lie-detector
 cd lie-detector
 npm install
 npm run build
@@ -50,7 +50,7 @@ npm link
 lie-detector --help
 ```
 
-After an npm publish, the same command is available without a global install:
+An npm release is planned but not published yet. Once it is, no install is needed:
 
 ```bash
 npx lie-detector --help

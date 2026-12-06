@@ -6,7 +6,7 @@ small; keep changes focused.
 ## Setup
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/Selahattinozdmr/lie-detector
 cd lie-detector
 npm install
 npm run build
