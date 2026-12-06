@@ -2,6 +2,8 @@
 
 **Find tests that pass but don't test anything.**
 
+![Lie Detector demo](demo/demo.gif)
+
 Coverage tells you which lines ran. It does not tell you whether a test would
 fail if the behavior changed. Lie Detector runs a small, local mutation audit
 and shows the gap.
@@ -198,10 +200,8 @@ unchanged afterwards.
 
 ### Recording
 
-The terminal recording script is at `demo/demo.tape`. It requires
-[VHS](https://github.com/charmbracelet/vhs). VHS was not installed in the build
-environment, so this README shows the real terminal output above instead of a
-GIF. If you have VHS:
+The demo GIF is generated from `demo/demo.tape` with
+[VHS](https://github.com/charmbracelet/vhs). To re-record it:
 
 ```bash
 vhs demo/demo.tape
