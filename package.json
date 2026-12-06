@@ -20,7 +20,8 @@
     "test:watch": "vitest",
     "test:py": "python3 -m unittest scripts/py/test_mutate.py scripts/py/test_quick.py",
     "test:all": "npm test && npm run test:py",
-    "e2e": "bash test/e2e.sh"
+    "e2e": "bash test/e2e.sh",
+    "prepublishOnly": "npm run build && npm test"
   },
   "keywords": [
     "claude",
@@ -48,5 +49,16 @@
     "tsx": "^4.20.6",
     "typescript": "^5.9.3",
     "vitest": "^3.2.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Selahattinozdmr/lie-detector.git"
+  },
+  "homepage": "https://selahattinozdmr.github.io/lie-detector/",
+  "bugs": {
+    "url": "https://github.com/Selahattinozdmr/lie-detector/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

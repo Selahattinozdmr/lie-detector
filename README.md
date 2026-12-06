@@ -28,6 +28,8 @@ AI-written and coverage-driven tests often share the same shape:
 Lie Detector makes that gap visible without uploading code, calling an LLM, or
 requiring an API key.
 
+**Website:** [https://selahattinozdmr.github.io/lie-detector/](https://selahattinozdmr.github.io/lie-detector/)
+
 ## Install
 
 Requirements: Node.js 22+, Git. Python 3.9+ is required only for the Python
@@ -50,7 +52,7 @@ npm link
 lie-detector --help
 ```
 
-An npm release is planned but not published yet. Once it is, no install is needed:
+From npm (no checkout needed):
 
 ```bash
 npx lie-detector --help
