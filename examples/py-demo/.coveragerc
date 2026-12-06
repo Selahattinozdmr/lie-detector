@@ -1,0 +1,6 @@
+[run]
+source = calc
+
+[report]
+omit =
+    test_*.py

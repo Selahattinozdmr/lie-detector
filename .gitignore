@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.lie-detector/
+.superpowers/
+__pycache__/
+.pytest_cache/
+.venv/
+.coverage
+*.pyc
+.DS_Store

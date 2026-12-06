@@ -1,0 +1,9 @@
+{
+  "name": "lie-detector-ts-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --silent",
+    "coverage": "vitest run --coverage --coverage.reporter=json-summary --coverage.reporter=text"
+  }
+}
