@@ -263,3 +263,5 @@ npm run e2e       # build + both demos + restore checks
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+Built by [Ozdex](https://ozdex.dev/?utm_source=github&utm_medium=readme).
